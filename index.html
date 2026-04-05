@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color theme switcher</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Color Theme Switcher</h1>
+    <p>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Assumenda, at?
+      Culpa pariatur minima qui numquam quibusdam. Ipsum amet tenetur,
+      voluptates ullam quo fugit dolore, quibusdam voluptas provident porro
+      fugiat error.
+    </p>
+    <div class="card-container">
+      <!-- card 1 -->
+      <div class="card">
+        <h3>Card Title 1</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda,
+          at?
+        </p>
+      </div>
+      <!-- card 2 -->
+      <div class="card">
+        <h3>Card Title 2</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda,
+          at?
+        </p>
+      </div>
+    </div>
+    <div class="theme-switcher">
+      <button onclick="setTheme('default')">Blue</button>
+      <button onclick="setTheme('dark')">Dark</button>
+      <button onclick="setTheme('green')">Green</button>
+    </div>
+     <script>
+    function setTheme(theme) {
+      document.body.className = theme;
+    }
+  </script>
+  </body>
+</html>
